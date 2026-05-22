@@ -17,19 +17,26 @@ public class FernandoPonce_Examen1 {
      */
     public static void main(String[] args) {
         Scanner leer = new Scanner(System.in);
-        int password = 123;
+        int password = 1234;
         int contrasena;
+        int vidas = 4;
         
         System.out.println("Ingrese una contrasena");
         contrasena = leer.nextInt();
-        if (contrasena < 8);
-        System.out.println("La contrasena es menor a 8 caracteres");
-        elif()
+        
+        while (vidas > 0){
+        if (contrasena < password) {
+            System.out.println("La contrasena es menor ");
+            else if(contrasena > password);
+            System.out.println("Lacontraseña es mayor");
+            else;
+            System.out.println("La contraseña es correcta");
+                
         
         
         
                 
-                
+        }           
     }
-    
+  }
 }
